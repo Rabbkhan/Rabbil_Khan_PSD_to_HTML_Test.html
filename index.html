@@ -3,215 +3,215 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>Benji Bakes</title>
-
     <link rel="stylesheet" href="css/style.css" />
   </head>
-
   <body>
-<header>
-  <nav class="navbar">
-    <h2 class="logo">BENJI BAKES</h2>
-    <ul class="nav-menu">
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Component</a></li>
-      <li><a href="#">Checkout</a></li>
-      <li><a href="#">Product</a></li>
-      <li><img src="/images/cartIcon.svg" alt="cartIcon" /></li>
-    </ul>
-  </nav>
-</header>
-
-<div class="hero-wrapper">
-<section class="hero">
-  <!-- Hero Text -->
-  <div class="hero-content">
-    <h1>Finest Taste, Tasteful Passion</h1>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-    <button class="btn">View All Products</button>
-  </div>
-
-  <!-- Main Hero Image -->
-  <div class="hero-image">
-    <img src="images/hero/hero-cookies.png" alt="Cookies" />
-  </div>
-
-  <!-- Decorative Ellipses -->
-  <div class="decorative ellipse ellipse1"></div>
-  <div class="decorative ellipse ellipse2"></div>
-  <div class="decorative ellipse ellipse3"></div>
-  <div class="decorative ellipse ellipse4"></div>
-  <div class="decorative ellipse ellipse5"></div>
-  <div class="decorative ellipse ellipse6"></div>
-  <div class="decorative ellipse ellipse7"></div>
-
-  <!-- Decorative Leaves (bottom-right) -->
-  <img class="decorative leaf leaf1" src="images/hero/leaf1.png" alt="Leaf 1" />
-  <img class="decorative leaf leaf2" src="images/hero/leaf2.svg" alt="Leaf 2" />
-  <img class="decorative leaf leaf3" src="images/hero/leaf3.svg" alt="Leaf 3" />
-</section>
-
-<section class="goals">
-  <div class="container">
-    <h2 class="section-title">Four goals of Hungry Bites</h2>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere tincidunt mollis. Proin molestie mattis molestie.</p>
-
-    <div class="goals-grid">
-
-      <!-- Goal 1 -->
-      <div class="goal">
-        <div class="goal-icon-wrapper">
-           <img class="goal-cros-icon" src="images/goals/X.png" alt="cross icon" />
-          <img class="goal-bg" src="images/goals/bg1.svg" alt="Background shape for Strong taste" />
-          <img class="goal-icon" src="images/goals/icon1.png" alt="Strong taste icon" />
-        </div>
-        <p>Strong taste</p>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <h2 class="logo">BENJI BAKES</h2>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Component</a></li>
+            <li><a href="#">Checkout</a></li>
+            <li><a href="#">Product</a></li>
+            <li>
+              <a href="#" class="cart-link"
+                ><img src="images/cartIcon.svg" alt="Cart" /><span>0</span></a
+              >
+            </li>
+          </ul>
+        </nav>
       </div>
+    </header>
 
-      <!-- Goal 2 -->
-      <div class="goal">
-        <div class="goal-icon-wrapper">
-          <img class="goal-bg" src="images/goals/bg2.svg" alt="Background shape for Flavour/Nutrition balance" />
-          <img class="goal-icon" src="images/goals/icon2.png" alt="Flavour/Nutrition balance icon" />
-        </div>
-        <p>Flavour/Nutrition balance</p>
-      </div>
-
-      <!-- Goal 3 -->
-      <div class="goal">
-        <div class="goal-icon-wrapper">
-          <img class="goal-bg" src="images/goals/bg3.svg" alt="Background shape for Inspirational bold, unique" />
-          <img class="goal-icon" src="images/goals/icon3.png" alt="Inspirational bold, unique icon" />
-        </div>
-        <p>Inspirational bold, unique</p>
-      </div>
-
-      <!-- Goal 4 -->
-      <div class="goal">
-        <div class="goal-icon-wrapper">
-          <img class="goal-bg" src="images/goals/bg4.svg" alt="Background shape for Flexible and scalable" />
-          <img class="goal-icon" src="images/goals/icon4.png" alt="Flexible and scalable icon" />
-        </div>
-        <p>Flexible and scalable</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-</div>
-<section class="about">
-  <div class="container about-wrapper">
-    <div class="about-img">
-      <!-- Main Dog Image -->
-      <img src="images/about/dog.png" alt="Dog" />
-
-      <!-- Decorative Shadows -->
-      <img class="about-shadow shadow1" src="images/about/shadow1.png" alt="Shadow 1" />
-      <img class="about-shadow shadow2" src="images/about/shadow2.png" alt="Shadow 2" />
-      <img class="about-shadow shadow3" src="images/about/shadow3.png" alt="Shadow 3" />
-      <img class="about-shadow shadow4" src="images/about/shadow4.png" alt="Shadow 4" />
-    </div>
-
-    <div class="about-text">
-      <h2>About Benji</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vel risus commodo viverra. Aenean posuere tincidunt mollis.</p>
-    </div>
-  </div>
-</section>
-
-   <section class="products">
-  <div class="container">
-    <h2 class="section-title">Explore our Products</h2>
-
-    <div class="product-wrapper">
-      <!-- Left side image -->
-      <div class="product-img product-img-left">
-        <img src="images/products/product1.png" alt="Chocolate Cookie" />
-      </div>
-
-      <!-- Text / CTA -->
-      <div class="product-text">
-        <h3>Chocolate Cookie</h3>
-        <p>Lorem ipsum dolor sit amet.</p>
-        <button class="btn">Buy Now</button>
-      </div>
-
-      <!-- Right side decorative image -->
-      <div class="product-img product-img-right">
-        <img src="images/products/product2.png" alt="Chocolate Cookie Decor" />
-
-         <div class="product-dots">
-    <span class="dot active"></span>
-    <span class="dot"></span>
-    <span class="dot"></span>
-    <span class="dot"></span>
-  </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-    <section class="news">
-      <div class="container">
-        <h2 class="section-title">We are in the News</h2>
-
-        <div class="news-grid">
-          <div class="news-card">
-
-            <img src="images/news/news1.png" alt="" />
-            <h4>Lorem ipsum dolor sit amet</h4>
-            <a href="#">Read more</a>
-          </div>
-
-          <div class="news-card">
-            <img src="images/news/news1.png" alt="" />
-            <h4>Lorem ipsum dolor sit amet</h4>
-            <a href="#">Read more</a>
-          </div>
-
-          <div class="news-card">
-            <img src="images/news/news1.png" alt="" />
-            <h4>Lorem ipsum dolor sit amet</h4>
-            <a href="#">Read more</a>
+    <main>
+      <section class="hero-shell">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-content">
+              <h1>Finest Taste,<br />Tasteful Passion</h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere
+                tincidunt mollis. Proin molestie mattis molestie.
+              </p>
+              <a href="#" class="btn">View All Products</a>
+            </div>
+            <img class="hero-cookies" src="images/hero/hero-cookies.png" alt="Flying cookies" />
+            <img class="hero-leaf" src="images/hero/leaf1.png" alt="Leaf art" />
           </div>
         </div>
+      </section>
+
+      <section class="goals">
+        <div class="container">
+          <div class="split-head">
+            <h2>Four goal of <br /><span>Hungry Bites’s</span></h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere
+              tincidunt mollis. Proin molestie mattis molestie.
+            </p>
+          </div>
+          <div class="goals-grid">
+            <article class="goal-item">
+              <div class="goal-icon-wrap">
+                <img class="goal-x" src="images/goals/X.png" alt="" />
+                <img class="goal-bg" src="images/goals/bg1.svg" alt="" />
+                <img class="goal-icon" src="images/goals/icon1.png" alt="Strong taste" />
+              </div>
+              <h3>Strong<br />taste</h3>
+            </article>
+            <article class="goal-item">
+              <div class="goal-icon-wrap">
+                <img class="goal-bg" src="images/goals/bg2.svg" alt="" />
+                <img class="goal-icon" src="images/goals/icon2.png" alt="Flavour / Nutrition balance" />
+              </div>
+              <h3>Flavour / Nu-<br />trition balance</h3>
+            </article>
+            <article class="goal-item">
+              <div class="goal-icon-wrap">
+                <img class="goal-bg" src="images/goals/bg3.svg" alt="" />
+                <img class="goal-icon" src="images/goals/icon3.png" alt="Inspirational bold, unique" />
+              </div>
+              <h3>Inspirational<br />bold, unique</h3>
+            </article>
+            <article class="goal-item">
+              <div class="goal-icon-wrap">
+                <img class="goal-bg" src="images/goals/bg4.svg" alt="" />
+                <img class="goal-icon" src="images/goals/icon4.png" alt="Flexible and scalable" />
+              </div>
+              <h3>Flexible and<br />scalable</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img src="images/about/dog.png" alt="Benji dog" />
+            <img class="shadow s1" src="images/about/shadow1.png" alt="" />
+            <img class="shadow s2" src="images/about/shadow2.png" alt="" />
+            <img class="shadow s3" src="images/about/shadow3.png" alt="" />
+            <img class="shadow s4" src="images/about/shadow4.png" alt="" />
+          </div>
+          <div class="about-copy">
+            <h2>About Benji</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere
+              tincidunt mollis. Proin molestie mattis molestie.
+            </p>
+            <p>
+              Curabitur tincidunt, velit id rutrum euismod, diam ex pharetra nisi, quis
+              maximus purus ipsum at lac us. Mauris sodales vestibulum nibh. Donec
+              pellentesque pretium pretium. Phasellus ante eros, maximus sit amet risus et,
+              fermentum auctor felis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="products">
+        <div class="container">
+          <h2 class="section-title">Explore our <span>Products</span></h2>
+          <p class="section-desc">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere tincidunt
+            mollis. Proin molestie mattis molestie.
+          </p>
+          <div class="products-grid">
+            <div class="product-visual">
+              <span class="circle"></span>
+              <img src="images/products/product1.png" alt="Chocolate cookie" />
+            </div>
+            <div class="product-copy">
+              <h3>CHOCOLATE COCIE</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere
+                tincidunt mollis. Proin molestie mattis molestie.
+              </p>
+              <p>
+                Curabitur tincidunt, velit id rutrum euismod, diam ex pharetra nisi, quis
+                maximus purus ipsum at lac us. Mauris sodales vestibulum nibh. Donec
+                pellentesque pretium
+              </p>
+              <a href="#" class="btn">Buy now</a>
+            </div>
+            <img class="product-float" src="images/products/product2.png" alt="Cookie piece" />
+          </div>
+          <div class="slider-dots">
+            <span class="active"></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="news">
+        <div class="container">
+          <h2 class="section-title">We are in <span>the News</span></h2>
+          <p class="section-desc">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere tincidunt
+            mollis. Proin molestie mattis molestie.
+          </p>
+          <div class="news-grid">
+            <article class="news-card">
+              <img src="images/news/news1.png" alt="News story 1" />
+              <h3>Lorem ipsum dolor sit amet, conse ctetur</h3>
+              <p>Lorem ipsum dolor sit amet, con ectetur adipiscing elit. Aenean posuere...</p>
+              <a href="#">Read more</a>
+            </article>
+            <article class="news-card">
+              <img src="images/news/news1.png" alt="News story 2" />
+              <h3>Lorem ipsum dolor sit amet, conse ctetur</h3>
+              <p>Lorem ipsum dolor sit amet, con ectetur adipiscing elit. Aenean posuere...</p>
+              <a href="#">Read more</a>
+            </article>
+            <article class="news-card">
+              <img src="images/news/news1.png" alt="News story 3" />
+              <h3>Lorem ipsum dolor sit amet, conse ctetur</h3>
+              <p>Lorem ipsum dolor sit amet, con ectetur adipiscing elit. Aenean posuere...</p>
+              <a href="#">Read more</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="discount">
+        <div class="container">
+          <h2>Get <span>10%</span> off for your <br />first purchase</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean posuere
+          </p>
+          <a href="#" class="btn">Order Today!</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Get In Touch</h3>
+          <p>10% off your first test and be the first to know about our Health Check, Fortify</p>
+          <div class="input-row"><input type="email" placeholder="Enter email id" /></div>
+        </div>
+        <div>
+          <h3>Quick Link</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Component</a></li>
+            <li><a href="#">Checkout</a></li>
+            <li><a href="#">Product page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Quick Link</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Component</a></li>
+            <li><a href="#">Checkout</a></li>
+            <li><a href="#">Product page</a></li>
+          </ul>
+        </div>
       </div>
-    </section>
-    <section class="discount">
-      <div class="container discount-box">
-        <h2>Get <span>10%</span> off for your first purchase</h2>
-
-        <a href="#" class="btn">Order Today!</a>
-      </div>
-    </section>
-
-    <footer class="footer">
-
-<div class="container footer-grid">
-
-<div>
-
-<h3>Get in touch</h3>
-
-<input type="email" placeholder="Enter email id">
-
-</div>
-
-<div>
-
-<h3>Quick Links</h3>
-
-<ul>
-<li><a href="#">Home</a></li>
-<li><a href="#">Product</a></li>
-<li><a href="#">Checkout</a></li>
-</ul>
-
-</div>
-
-</div>
-
-</footer>
+    </footer>
   </body>
 </html>
