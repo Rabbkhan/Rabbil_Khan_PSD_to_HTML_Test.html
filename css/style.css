@@ -22,9 +22,34 @@
 
 body {
   min-width: 1200px;
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: 'Playfair Display', serif;
   color: var(--ink);
-  background: #fff;
+  background: linear-gradient(
+    90deg,
+    #88A8D0 0%,
+    #8FD0E3 100%
+  );
+}
+
+/* ======================
+   HEADER + HERO BACKGROUND
+====================== */
+
+.top-gradient{
+  background: linear-gradient(
+    90deg,
+    #88A8D0 0%,
+    #8FB9D8 50%,
+    #8FD0E3 100%
+  );
+}
+
+.header-hero-bg{
+  background: linear-gradient(
+    90deg,
+    #88A8D0,
+    #8FD0E3
+  );
 }
 
 img {
@@ -98,10 +123,11 @@ h2,
 .hero-card {
   position: relative;
   min-height: 560px;
-  border-radius: 24px;
+  border-radius: 30px;
   overflow: hidden;
   background: linear-gradient(90deg, var(--hero-1), var(--hero-2));
   padding: 86px 62px;
+width: 1205px;
 }
 
 .hero-card::before,
@@ -133,9 +159,17 @@ h2,
 }
 
 .hero-content h1 {
-  font-size: 71px;
+  /* font-size: 71px;
   line-height: 0.95;
-  margin-bottom: 24px;
+  margin-bottom: 24px; */
+
+  width: 620px;
+height: 266px;
+font-size: 82px;
+line-height: 94px;
+color: #15222f;
+font-weight: 400;
+font-family: "Tiempos Headline";
 }
 
 .hero-content p {
@@ -178,6 +212,7 @@ h2,
 
 .goals {
   padding: 70px 0 78px;
+  background-color: white;
 }
 
 .split-head {
